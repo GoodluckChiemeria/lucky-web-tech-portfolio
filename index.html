@@ -24,7 +24,21 @@
 
     <header class="site-header">
       <a class="wordmark" href="#home" aria-label="Lucky Web Tech, home">
-        <span class="wordmark-mark">L<span>W</span>T</span>
+        <span class="wordmark-mark" aria-hidden="true">
+          <svg class="brand-symbol" viewBox="0 0 32 32" fill="none">
+            <defs>
+              <linearGradient id="brand-gradient" x1="5" y1="24" x2="27" y2="7" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#C1F477" />
+                <stop offset=".55" stop-color="#83E1BC" />
+                <stop offset="1" stop-color="#AA91FF" />
+              </linearGradient>
+            </defs>
+            <path d="M5.5 22.5h5a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 1 7 0v6a3.5 3.5 0 0 0 3.5 3.5h2" stroke="url(#brand-gradient)" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="14" cy="13" r="1.5" fill="#C1F477" />
+            <circle cx="17.5" cy="13" r="1.5" fill="#91DFB5" />
+            <path d="m24 5 .9 2.1L27 8l-2.1.9L24 11l-.9-2.1L21 8l2.1-.9L24 5Z" fill="#AA91FF" />
+          </svg>
+        </span>
         <span class="wordmark-name">Lucky Web Tech<span class="wordmark-dot">.</span></span>
       </a>
 
@@ -206,7 +220,7 @@
     </main>
 
     <footer class="site-footer section-shell">
-      <a class="wordmark footer-wordmark" href="#home" aria-label="Lucky Web Tech, home"><span class="wordmark-mark">L<span>W</span>T</span><span class="wordmark-name">Lucky Web Tech<span class="wordmark-dot">.</span></span></a>
+      <a class="wordmark footer-wordmark" href="#home" aria-label="Lucky Web Tech, home"><span class="wordmark-mark" aria-hidden="true"><svg class="brand-symbol" viewBox="0 0 32 32" fill="none"><defs><linearGradient id="footer-brand-gradient" x1="5" y1="24" x2="27" y2="7" gradientUnits="userSpaceOnUse"><stop stop-color="#C1F477" /><stop offset=".55" stop-color="#83E1BC" /><stop offset="1" stop-color="#AA91FF" /></linearGradient></defs><path d="M5.5 22.5h5a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 1 7 0v6a3.5 3.5 0 0 0 3.5 3.5h2" stroke="url(#footer-brand-gradient)" stroke-width="2.2" stroke-linecap="round" /><circle cx="14" cy="13" r="1.5" fill="#C1F477" /><circle cx="17.5" cy="13" r="1.5" fill="#91DFB5" /><path d="m24 5 .9 2.1L27 8l-2.1.9L24 11l-.9-2.1L21 8l2.1-.9L24 5Z" fill="#AA91FF" /></svg></span><span class="wordmark-name">Lucky Web Tech<span class="wordmark-dot">.</span></span></a>
       <p>Made with intention <span>✳</span> and a little bit of caffeine.</p>
       <div class="footer-links"><a href="mailto:hello@yourdomain.com">EMAIL</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a></div>
       <span class="copyright">© <span id="year"></span> GOODLUCK CHIEMERIA</span>
