@@ -24,8 +24,9 @@
     content="A product-minded software engineer building thoughtful digital experiences, from first sketch to production." />
   <meta name="twitter:image"
     content="https://goodluckchiemeria.github.io/lucky-web-tech-portfolio/assets/og-image.png" />
-  <meta name="theme-color" content="#090a0d" />
+  <meta name="theme-color" content="#f6f8fb" />
   <title>Goodluck Chiemeria — Lucky Web Tech</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -36,34 +37,47 @@
 </head>
 
 <body>
-  <div class="page-glow page-glow--top" aria-hidden="true"></div>
-  <div class="page-glow page-glow--bottom" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="ambient-motion" aria-hidden="true">
+    <svg class="energy-trails" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
+      <defs>
+        <linearGradient id="energy-blue" x1="0" y1="0" x2="1" y2="1">
+          <stop stop-color="#2788e4" stop-opacity="0" />
+          <stop offset=".48" stop-color="#2788e4" />
+          <stop offset="1" stop-color="#0bbf87" stop-opacity="0" />
+        </linearGradient>
+        <linearGradient id="energy-green" x1="0" y1="0" x2="1" y2="1">
+          <stop stop-color="#0bbf87" stop-opacity="0" />
+          <stop offset=".52" stop-color="#0bbf87" />
+          <stop offset="1" stop-color="#2788e4" stop-opacity="0" />
+        </linearGradient>
+        <linearGradient id="energy-purple" x1="1" y1="0" x2="0" y2="1">
+          <stop stop-color="#9800d1" stop-opacity="0" />
+          <stop offset=".5" stop-color="#9800d1" />
+          <stop offset="1" stop-color="#2788e4" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      <g class="energy-core">
+        <path class="energy-path energy-path--one" pathLength="100"
+          d="M13 -8 13 17 19 23 19 41 24 46 24 67 30 73 30 109" stroke="url(#energy-blue)" />
+        <path class="energy-path energy-path--two" pathLength="100"
+          d="M-8 31 14 31 20 36 43 36 49 42 72 42 78 48 108 48" stroke="url(#energy-green)" />
+        <path class="energy-path energy-path--three" pathLength="100"
+          d="M88 -8 88 15 82 21 82 39 77 44 77 63 71 69 71 109" stroke="url(#energy-purple)" />
+      </g>
+    </svg>
+    <span class="ambient-object ambient-orb"></span>
+    <span class="ambient-object ambient-ring"></span>
+    <span class="ambient-object ambient-spark"></span>
+    <span class="ambient-object ambient-cross">+</span>
+    <span class="ambient-object ambient-capsule"><i></i><i></i><i></i></span>
+  </div>
 
   <header class="site-header">
     <a class="wordmark" href="#home" aria-label="Lucky Web Tech, home">
-      <span class="wordmark-mark" aria-hidden="true">
-        <svg class="brand-symbol" viewBox="0 0 32 32" fill="none">
-          <defs>
-            <linearGradient id="brand-gradient" x1="5" y1="24" x2="27" y2="7" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#C1F477" />
-              <stop offset=".55" stop-color="#83E1BC" />
-              <stop offset="1" stop-color="#AA91FF" />
-            </linearGradient>
-          </defs>
-          <path d="M5.5 22.5h5a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 1 7 0v6a3.5 3.5 0 0 0 3.5 3.5h2"
-            stroke="url(#brand-gradient)" stroke-width="2.2" stroke-linecap="round" />
-          <circle cx="14" cy="13" r="1.5" fill="#C1F477" />
-          <circle cx="17.5" cy="13" r="1.5" fill="#91DFB5" />
-          <path d="m24 5 .9 2.1L27 8l-2.1.9L24 11l-.9-2.1L21 8l2.1-.9L24 5Z" fill="#AA91FF" />
-        </svg>
-      </span>
+      <img class="wordmark-mark" src="assets/logo.png" alt="" />
       <span class="wordmark-name">Lucky Web Tech<span class="wordmark-dot">.</span></span>
     </a>
-
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-      <span></span><span></span>
-      <span class="sr-only">Toggle navigation</span>
-    </button>
 
     <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
       <a href="#work">Work</a>
@@ -71,9 +85,27 @@
       <a href="#process">Approach</a>
       <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
     </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"
+        aria-pressed="false">
+        <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="3.5" />
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+        </svg>
+        <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z" />
+          <path d="m16.8 4 .6 1.6L19 6.2l-1.6.6-.6 1.6-.6-1.6-1.6-.6 1.6-.6.6-1.6Z" />
+        </svg>
+      </button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+    </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero section-shell" id="home">
       <div class="hero-copy reveal">
         <div class="availability"><span class="availability-pulse"></span> AVAILABLE FOR SELECT PROJECTS</div>
@@ -95,28 +127,6 @@
         <div class="art-orbit orbit-one"></div>
         <div class="art-orbit orbit-two"></div>
         <div class="art-glow"></div>
-        <svg class="hero-wires" viewBox="0 0 768 894" preserveAspectRatio="xMidYMax meet" aria-hidden="true"
-          focusable="false">
-          <defs>
-            <linearGradient id="hero-wire-gradient" x1="120" y1="170" x2="670" y2="700" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#c1f477" />
-              <stop offset=".48" stop-color="#6de9d0" />
-              <stop offset="1" stop-color="#aa91ff" />
-            </linearGradient>
-            <filter id="hero-wire-blur" x="-30%" y="-30%" width="160%" height="160%">
-              <feGaussianBlur stdDeviation="7" />
-            </filter>
-          </defs>
-          <path class="hero-wire-glow"
-            d="M225 183C214 99 267 23 350 17c82-6 145 48 151 133 5 69-14 129-9 177 5 48 35 69 84 91 61 27 118 46 154 94 27 36 39 75 38 116M22 628c0-59 31-103 77-141 44-37 102-52 138-91 30-33 40-72 34-118-6-44-20-77-18-119" />
-          <path class="hero-wire-line"
-            d="M225 183C214 99 267 23 350 17c82-6 145 48 151 133 5 69-14 129-9 177 5 48 35 69 84 91 61 27 118 46 154 94 27 36 39 75 38 116M22 628c0-59 31-103 77-141 44-37 102-52 138-91 30-33 40-72 34-118-6-44-20-77-18-119" />
-          <path class="hero-wire-glow hero-wire-accent"
-            d="M91 463c26-20 48-21 69-5 16 12 23 30 23 49M584 465c25-20 51-19 69-2 15 14 19 31 16 48" />
-          <path class="hero-wire-line hero-wire-accent"
-            d="M91 463c26-20 48-21 69-5 16 12 23 30 23 49M584 465c25-20 51-19 69-2 15 14 19 31 16 48" />
-          <path class="hero-wire-line hero-wire-orbit" d="M151 777c105 43 347 55 467-16" />
-        </svg>
         <img class="hero-portrait" src="assets/goodluck-hero.png" alt="Goodluck smiling and giving two thumbs up" />
       </div>
       <a class="scroll-cue" href="#work"><span></span> SCROLL TO EXPLORE</a>
@@ -280,25 +290,15 @@
   </main>
 
   <footer class="site-footer section-shell">
-    <a class="wordmark footer-wordmark" href="#home" aria-label="Lucky Web Tech, home"><span class="wordmark-mark"
-        aria-hidden="true"><svg class="brand-symbol" viewBox="0 0 32 32" fill="none">
-          <defs>
-            <linearGradient id="footer-brand-gradient" x1="5" y1="24" x2="27" y2="7" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#C1F477" />
-              <stop offset=".55" stop-color="#83E1BC" />
-              <stop offset="1" stop-color="#AA91FF" />
-            </linearGradient>
-          </defs>
-          <path d="M5.5 22.5h5a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 1 7 0v6a3.5 3.5 0 0 0 3.5 3.5h2"
-            stroke="url(#footer-brand-gradient)" stroke-width="2.2" stroke-linecap="round" />
-          <circle cx="14" cy="13" r="1.5" fill="#C1F477" />
-          <circle cx="17.5" cy="13" r="1.5" fill="#91DFB5" />
-          <path d="m24 5 .9 2.1L27 8l-2.1.9L24 11l-.9-2.1L21 8l2.1-.9L24 5Z" fill="#AA91FF" />
-        </svg></span><span class="wordmark-name">Lucky Web Tech<span class="wordmark-dot">.</span></span></a>
+    <a class="wordmark footer-wordmark" href="#home" aria-label="Lucky Web Tech, home">
+      <img class="wordmark-mark" src="assets/logo.png" alt="" />
+      <span class="wordmark-name">Lucky Web Tech<span class="wordmark-dot">.</span></span>
+    </a>
     <p>Made with intention <span>✳</span> and a little bit of caffeine.</p>
-    <div class="footer-links"><a href="mailto:hello@yourdomain.com">EMAIL</a><a href="https://www.linkedin.com/"
-        target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/" target="_blank"
-        rel="noreferrer">GITHUB ↗</a></div>
+    <div class="footer-links">
+      <a href="https://wa.me/2349035215292" target="_blank" rel="noreferrer">WHATSAPP ↗</a>
+      <a href="https://github.com/GoodluckChiemeria" target="_blank" rel="noreferrer">GITHUB ↗</a>
+    </div>
     <span class="copyright">© <span id="year"></span> GOODLUCK CHIEMERIA</span>
   </footer>
 </body>
