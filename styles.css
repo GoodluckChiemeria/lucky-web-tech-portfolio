@@ -806,7 +806,7 @@ h2 {
 }
 
 .project-preview--fpno {
-  background: #eef5ef;
+  background: linear-gradient(125deg, #f0f3fb, #f8f9fb 72%);
 }
 
 .project-preview img {
@@ -1434,8 +1434,10 @@ html[data-theme="dark"] .project-preview {
 }
 
 html[data-theme="dark"] .project-preview--fpno {
-  background: #19281f;
+  background: linear-gradient(125deg, #f0f3fb, #f8f9fb 72%);
 }
+
+
 
 html[data-theme="dark"] .project-mentoring {
   background:
